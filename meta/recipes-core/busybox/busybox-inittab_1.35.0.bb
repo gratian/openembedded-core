@@ -38,7 +38,7 @@ EOF
 
 		for n in ${SYSVINIT_ENABLED_GETTYS}
 		do
-			echo "tty$n:12345:respawn:${base_sbindir}/getty 38400 tty$n" >> ${D}${sysconfdir}/inittab
+			echo "tty$n:12345:respawn:${base_sbindir}/getty 115200 tty$n" >> ${D}${sysconfdir}/inittab
 		done
 		echo "" >> ${D}${sysconfdir}/inittab
 	fi
